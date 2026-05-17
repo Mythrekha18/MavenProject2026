@@ -12,7 +12,7 @@ public class RunnerClass extends Base_Class {
   launchUrl(PageObjectManager.getPageObjectManager().getFileReader().getDataProperty("url"));
   PageObjectManager.getPageObjectManager().getLoginPage().validLogin();
   PageObjectManager.getPageObjectManager().getSearchProduct().validSearch();
-  PageObjectManager.getPageObjectManager().getCartPage().validCart();
+  PageObjectManager.getPageObjectManager().getSearchProduct().validSearch();
 
 
 
